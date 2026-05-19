@@ -9,10 +9,10 @@ public class MaiderSantesteban {
         System.out.println("Libros iniciales: " + librosDisponibles);
 
         librosDisponibles = actualizarLibros(librosDisponibles, -4);
-        System.out.println("Préstamo realizado.");
+        mostrarMensaje("Préstamo realizado.");
 
-        librosDisponibles = actualizarLibros(librosDisponibles, 2);
-        System.out.println("Devolución realizada.");
+        librosDisponibles = actualizarLibros(librosDisponibles, 2);        
+        mostrarMensaje("Devolución realizada.");
 
         librosDisponibles = actualizarLibros(librosDisponibles, -15);
 
@@ -28,5 +28,9 @@ public class MaiderSantesteban {
         }
 
         return nuevoTotal;
+    }
+    
+    public static void mostrarMensaje(String mensaje) {
+    	System.out.println(mensaje);
     }
 }
